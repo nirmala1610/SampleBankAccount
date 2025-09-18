@@ -32,5 +32,6 @@ public class BankService{
 			System.out.println(r1.calculateMaturityAmount(principal, rateOfInterst));
 			
 		}
+		
 	}
 }

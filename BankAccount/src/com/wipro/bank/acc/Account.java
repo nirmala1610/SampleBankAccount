@@ -28,6 +28,6 @@ public abstract class Account {
 	}
 	
 	public abstract float calculateInterst();
-	public abstract float calculateAmountDepoisted();
+	public abstract float calculateAmountDepoisted();  
 	
 }
