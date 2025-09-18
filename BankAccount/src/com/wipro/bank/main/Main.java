@@ -29,6 +29,8 @@ public class Main {
 		
 		b1.calculate(principal,tenure,age,gender) ;
 		
+		sc.close();
+		
 	}
 
 }
